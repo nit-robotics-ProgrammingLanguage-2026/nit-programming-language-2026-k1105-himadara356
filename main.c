@@ -22,8 +22,10 @@ int main(void)
     struct data best;
     fp=fopen(fname,"r");
     if(fp == NULL)
+    {
         printf("NG");
         return 0;
+    }
   while (fscanf(fp, "%d %98s %f %d %d",&s.no,s.name,&s.fp,&s.e,&s.m) == 5)
     {
         sum = s.e + s.m;
