@@ -37,7 +37,7 @@ int main(void)
             best = s;
         }
     }
-              if(max = -1)
+              if(max == -1)
             {
                printf("EMPTY");
              }
