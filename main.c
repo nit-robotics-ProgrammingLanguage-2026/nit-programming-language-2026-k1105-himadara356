@@ -33,7 +33,7 @@ int main(void)
         }
     }
 
-    printf(???);
+    printf("%s %d",s.name,sum);
     fclose(fp);
 
     return 0;
