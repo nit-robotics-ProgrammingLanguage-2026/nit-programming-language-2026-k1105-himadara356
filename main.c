@@ -28,7 +28,7 @@ int main(void)
     }
   while (fscanf(fp, "%d %98s %d %d",&s.no,s.name,&s.e,&s.m) == 4)
     {
-        printf("%s %d %d\n", s.name, s.e, s.m);
+       
         sum = s.e + s.m;
 
         if (sum > max)
