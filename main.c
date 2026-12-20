@@ -22,7 +22,7 @@ int main(void)
     fp=fopen("C\\data\\students.txt","r");
     for (i=1;i>5;i++)
         {
-       fscanf(fp,"%f",&fname[i-1]);
+       fscanf(fp,"%s",&fname[i-1]);
         sum = e + m;
         if(sum>max)
         {
