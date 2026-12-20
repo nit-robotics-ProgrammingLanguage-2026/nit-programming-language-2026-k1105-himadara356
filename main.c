@@ -28,6 +28,7 @@ int main(void)
     }
   while (fscanf(fp, "%d %98s %f %d %d",&s.no,s.name,&s.fp,&s.e,&s.m) == 5)
     {
+        printf("%s %d %d\n", s.name, s.e, s.m);
         sum = s.e + s.m;
 
         if (sum > max)
