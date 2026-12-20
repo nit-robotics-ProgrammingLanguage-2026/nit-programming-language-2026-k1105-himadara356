@@ -23,10 +23,10 @@ int main(void)
        fscanf(fp,"%f",&fname[i-1]);
         e = fname[i-1][2];
         m = fname[i-1][3];
-        sum = e + m
+        sum = e + m;
         if(sum>max)
         {
-         max =  sum
+         max =  sum;
         }
         }
 
