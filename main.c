@@ -20,7 +20,7 @@ int main(void)
     int max =-1;
     struct data s;
     struct data best;
-    fp=fopen("students.txt","r");
+    fp=fopen(fname,"r");
     if(fp == NULL)
         printf("NG");
         return 0;
