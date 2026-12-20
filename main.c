@@ -27,7 +27,7 @@ int main(void)
        fscanf(fp,"%s",&fname[i-1]);
         es = fname[i-1]*e;
         ms = fname[i-1]*m;
-        sum = e + m;
+        sum = es + ms;
         if(sum>max)
         {
          max =  sum;
