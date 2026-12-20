@@ -20,8 +20,10 @@ int main(void)
     int max =-1;
     struct data s;
     struct data best;
-    fp=fopen("%127s","r");
-    if(fp == NULL) return 0;
+    fp=fopen(fname,"r");
+    if(fp == NULL)
+        printf("NG");
+        return 0;
   while (fscanf(fp, "%d %98s %f %d %d",&s.no,s.name,&s.fp,&s.e,&s.m) == 5)
     {
         sum = s.e + s.m;
@@ -33,7 +35,7 @@ int main(void)
         }
     }
 
-    printf("%s %d",s.name,sum);
+    printf("%s %d",best.name,max);
     fclose(fp);
 
     return 0;
