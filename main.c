@@ -23,7 +23,7 @@ int main(void)
     fp=fopen(fname,"r");
     if(fp == NULL)
     {
-        printf("EMPTY");
+        printf("NG");
         return 0;
     }
   while (fscanf(fp, "%d %98s %d %d",&s.no,s.name,&s.e,&s.m) == 4)
@@ -37,9 +37,14 @@ int main(void)
             best = s;
         }
     }
-
+    if(max = -1)
+    {
+      printf("EMPTY");
+    }
+   else
+    {
     printf("%s %d\n", best.name, max);
     fclose(fp);
-
+    }
     return 0;
 }
