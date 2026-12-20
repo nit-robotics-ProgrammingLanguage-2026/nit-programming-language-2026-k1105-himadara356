@@ -16,23 +16,24 @@ int main(void)
 
     /* TODO: fopen で開き、全行から (e + m) が最大の学生を探して出力し、fclose で閉じる */
     FILE*fp;
-    int i;
-    int es = 0;
-    int ms = 0;
     int sum;
     int max =-1;
-    fp=fopen("C\\data\\students.txt","r");
-    for (i=1;i>5;i++)
+    struct data s;
+    struct data best;
+    fp=fopen("%127s","r");
+    if(fp == NULL) return 0;
+  while (fscanf(fp, "%d %98s %f %d %d",&s.no,s.name,&s.fp,&s.e,&s.m) == 5)
+    {
+        sum = s.e + s.m;
+
+        if (sum > max)
         {
-       fscanf(fp,"%s",&fname[i-1]);
-        es = fname[i-1]*e;
-        ms = fname[i-1]*m;
-        sum = es + ms;
-        if(sum>max)
-        {
-         max =  sum;
+            max = sum;
+            best = s;
         }
-        }
+    }
+
+    printf(???);
     fclose(fp);
 
     return 0;
