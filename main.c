@@ -35,7 +35,7 @@ int main(void)
         }
     }
 
-    printf("%s %d",best.name,max);
+    printf("%s %d\n", best.name, max);
     fclose(fp);
 
     return 0;
