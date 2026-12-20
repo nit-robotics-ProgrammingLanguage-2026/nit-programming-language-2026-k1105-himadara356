@@ -37,14 +37,14 @@ int main(void)
             best = s;
         }
     }
-    if(max = -1)
-    {
-      printf("EMPTY");
-    }
-   else
-    {
-    printf("%s %d\n", best.name, max);
-    fclose(fp);
-    }
+              if(max = -1)
+            {
+               printf("EMPTY");
+             }
+             else
+             {
+             printf("%s %d\n", best.name, max);
+             fclose(fp);
+             }
     return 0;
 }
