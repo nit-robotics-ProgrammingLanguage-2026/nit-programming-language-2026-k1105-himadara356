@@ -23,7 +23,7 @@ int main(void)
     fp=fopen(fname,"r");
     if(fp == NULL)
     {
-        printf("NG");
+        printf("EMPTY");
         return 0;
     }
   while (fscanf(fp, "%d %98s %d %d",&s.no,s.name,&s.e,&s.m) == 4)
