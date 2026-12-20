@@ -15,7 +15,7 @@ int main(void)
     if (scanf("%127s", fname) != 1) return 0;
 
     /* TODO: fopen で開き、全行から (e + m) が最大の学生を探して出力し、fclose で閉じる */
-    FILE*fp
+    FILE*fp;
     int i;
     int sum;
     int max =-1;
