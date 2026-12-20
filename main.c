@@ -3,7 +3,7 @@
 struct data {
     int no;
     char name[99];
-    char fp;
+    float fp;
     int e;
     int m;
 
